@@ -48,6 +48,10 @@ def get_response(user_input: str) -> str:
         return faq_data["certificates"]
     elif "mentor" in text or "coach" in text:
         return faq_data.get("mentors", "We have experienced mentors available.")
+    elif "masterclass" in text or "coach" in text:
+        return faq_data["Masterclass"]
+    elif "partnership" in text or "collaboration" in text:
+        return faq_data["partnership"]
     else:
         # Fallback to AI with context
         return ask_ai(user_input)
