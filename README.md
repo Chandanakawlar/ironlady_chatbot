@@ -41,11 +41,4 @@
 
 ---
 
-## 🖼️ Output
-images\Screenshot 2025-09-07 160055.png
 
-images\Screenshot 2025-09-07 160202.png
-
-images\Screenshot 2025-09-07 160338.png
-
-images\Screenshot 2025-09-07 160350.png
