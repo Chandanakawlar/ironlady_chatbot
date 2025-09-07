@@ -31,8 +31,8 @@
 
 ## ⚡How to Run the Project
 
-- **Clone the Repository**: git clone https://github.com/Chandanakawlar/IronLady_Chatbot_1.git<br>
-                            cd IronLady_Chatbot_1
+- **Clone the Repository**: git clone https://github.com/Chandanakawlar/ironlady_chatbot.git<br>
+                            cd ironlady_chatbot
 - **Create a Virtual Environment**: python -m venv venv<br>
                                     venv\Scripts\activate
 - **Install Dependencies**: pip install -r requirements.txt
@@ -40,5 +40,6 @@
 - **Access in Browser**: Open: http://127.0.0.1:5000
 
 ---
+
 
 
