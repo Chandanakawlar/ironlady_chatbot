@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Iron Lady Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div id="container">
+    <div id="sidebar">
+      <h2>Chat History</h2>
+      <div id="history"></div>
+    </div>
+
+    <div id="main">
+      <header>
+        Welcome to Iron Lady Chatbot – Ask about our Leadership Programs!
+        <button id="toggle-btn">☰</button>
+      </header>
+
+      <div id="chat-container">
+        <div class="bot">Hello! Ask about Programs, Duration, Online/Offline, Certificates, Mentors, or Partnership.</div>
+      </div>
+
+      <div id="input-container">
+        <input id="user-input" type="text" placeholder="Type your message..." />
+        <button id="send-btn">Send</button>
+        <button id="reset-btn">Reset Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
